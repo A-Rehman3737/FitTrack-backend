@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(curl -X POST http://localhost:5000/api/chat -H \"Content-Type: application/json\" -d \"{\"\"message\"\":\"\"Say hello in one word\"\"}\")",
+      "Bash(curl -X POST http://localhost:5000/api/chat -H \"Content-Type: application/json\" -d \"{\"\"message\"\":\"\"What is fitness? Answer in one short sentence.\"\"}\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

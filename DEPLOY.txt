@@ -1,0 +1,26 @@
+========================================
+BACKEND DEPLOYMENT INSTRUCTIONS (VERCEL)
+========================================
+
+1. ENVIRONMENT VARIABLES TO SET IN VERCEL:
+   ----------------------------------------
+   Go to your Vercel project settings > Environment Variables
+   and add these variables:
+
+   MONGO_URI=your_mongodb_connection_string
+   JWT_SECRET=your_jwt_secret_key
+   GEMINI_API_KEY=your_gemini_api_key
+   EMAIL_USER=your_email@example.com
+   EMAIL_PASS=your_email_password
+
+2. DEPLOYMENT:
+   -----------
+   - Push your backend code to GitHub
+   - Import the project in Vercel
+   - Set Root Directory to: backend
+   - Deploy!
+
+3. AFTER DEPLOYMENT:
+   -----------------
+   - Copy your deployed backend URL (e.g., https://your-backend.vercel.app)
+   - You'll need this URL for the frontend deployment
